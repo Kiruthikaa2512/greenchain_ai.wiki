@@ -1,21 +1,41 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="642" data-end="700"><strong data-start="644" data-end="700">GreenChain-AI: Sustainable Supply Chain Intelligence</strong></h1>
-<p data-start="702" data-end="1035">GreenChain-AI is a unified sustainability analytics system built to help organizations reduce environmental impact across transportation, forecasting, suppliers, and warehouse operations.<br data-start="889" data-end="892">
-The platform computes a <strong data-start="916" data-end="948">Sustainability Index (0–100)</strong> based on emissions, waste, supplier ESG performance, and warehouse energy consumption.</p>
-<p data-start="1037" data-end="1178">This guide explains <strong data-start="1057" data-end="1178">how the system works, how to use each module, what each button does, and the internal logic behind every calculation.</strong></p>
-<hr data-start="1180" data-end="1183">
-<h1 data-start="1185" data-end="1213"><strong data-start="1187" data-end="1213">1. System Architecture</strong></h1>
-<p data-start="1215" data-end="1257">Below is the detailed system flow diagram:</p>
-<pre class="overflow-visible!" data-start="1259" data-end="2240"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-mermaid"><span>flowchart TD
+<h1>GreenChain-AI: Sustainable Supply Chain Intelligence</h1>
 
-subgraph User Inputs
-    A1[Route CSV / Delivery Stops]
-    A2[Demand CSV / Safety Stock]
-    A3[Supplier CSV / Weight Config]
-    A4[Warehouse CSV / Ops Settings]
-end
+<p><strong>Author:</strong> Kiruthikaa Natarajan Srinivasan</p>
+<p><strong>Originally developed for submission to Vibethon 2025 on Devpost</strong></p>
+<p><strong>Live demo:</strong> <a href="https://greenchainai.streamlit.app/" target="_blank">GreenChain-AI Streamlit App</a></p>
+<p><strong>Devpost submission:</strong> <a href="https://aethra-global-vibeathon-2025.devpost.com/" target="_blank">Aethra Global Vibethon 2025</a></p>
 
+<hr>
+
+<h1>Introduction</h1>
+<p>
+GreenChain-AI is a unified sustainability analytics system built to help organizations reduce environmental impact across transportation, forecasting, suppliers, and warehouse operations.<br>
+The platform computes a <strong>Sustainability Index (0–100)</strong> based on emissions, waste, supplier ESG performance, and warehouse energy consumption.
+</p>
+<p>
+This guide explains <strong>how the system works, how to use each module, what each button does, and the internal logic behind every calculation.</strong>
+</p>
+
+<hr>
+
+<h1>1. System Architecture</h1>
+<p>Below is the detailed system flow diagram:</p>
+
+<pre class="overflow-visible!">
+<code class="whitespace-pre! language-mermaid">
+flowchart TD
+    subgraph User Inputs
+        A1[Route CSV / Delivery Stops]
+        A2[Demand CSV / Safety Stock]
+        A3[Supplier CSV / Weight Config]
+        A4[Warehouse CSV / Ops Settings]
+    end
+</code>
+</pre>
+</body>
+</html>
 subgraph Validation Layer
     V1[CSV Validator]
     V2[Sample Data Fallback]
@@ -32,6 +52,9 @@ subgraph Scoring Layer
     S1[Score Normalizer (0–100)]
     S2[Weighted Aggregator]
 end
+</code>
+</pre>
+
 
 subgraph Index Engine
     I1[Compute Final Sustainability Index]
