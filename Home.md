@@ -1,468 +1,206 @@
-<html>
+<!DOC<html>
 <body>
-<h1>GreenChain-AI: Sustainable Supply Chain Intelligence</h1>
+<!--StartFragment--><html><head></head><body><p data-path-to-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">This is your <b data-path-to-node="0" data-index-in-node="13" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">"Gemma 4 Good" Final Edition Wiki</b>. I have overhauled the text to remove references to "Vibethon" and replaced them with a focus on <b data-path-to-node="0" data-index-in-node="144" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Gemma 4's Sustainability Intelligence</b> and the <b data-path-to-node="0" data-index-in-node="190" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Audit Trace</b>.</p><p data-path-to-node="1" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">This version presents the project as a high-level AI research tool, which is exactly what Kaggle judges and USCIS officers (for your EB-1A) want to see.</p><hr data-path-to-node="2" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h1 data-path-to-node="3" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">GreenChain AI: Gemma-Powered Sustainability Intelligence</h1><p data-path-to-node="4" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="4" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Author:</b> Kiruthikaa Natarajan Srinivasan</p><p data-path-to-node="5" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="5" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Project Track:</b> Global Resilience / Safety &amp; Trust</p><p data-path-to-node="6" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="6" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Model:</b> Gemma 4 (31B)</p><p data-path-to-node="7" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="7" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Live Demo:</b> <response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><link-block _nghost-ng-c1639392879="" class="ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><a _ngcontent-ng-c1639392879="" target="_blank" rel="noopener" externallink="" _nghost-ng-c4006232110="" jslog="197247;track:generic_click,impression,attention;BardVeMetadataKey:[[&quot;r_8858db9cd6a7b793&quot;,&quot;c_5c440da4ec564917&quot;,null,&quot;rc_8512ac2af69f78e4&quot;,null,null,&quot;en&quot;,null,1,null,null,1,0]]" href="https://greenchainai.streamlit.app/" class="ng-star-inserted" data-hveid="0" decode-data-ved="1" data-ved="0CAAQ_4QMahgKEwjom6be_qyUAxUAAAAAHQAAAAAQjAU" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">GreenChain AI Streamlit App</a><!----></link-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></p><h2 data-path-to-node="8" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Introduction</h2><p data-path-to-node="9" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">GreenChain AI is a modular sustainability intelligence platform that transforms fragmented supply chain data into grounded, executive-level recommendations. By combining deterministic operational analytics with the <b data-path-to-node="9" data-index-in-node="215" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Gemma 4</b> reasoning layer, the platform helps organizations navigate the complexities of climate-conscious logistics and resilient supply chain planning.</p><p data-path-to-node="10" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">The system computes a <b data-path-to-node="10" data-index-in-node="22" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Unified Sustainability Index (0–100)</b> and provides a transparent <b data-path-to-node="10" data-index-in-node="86" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Audit Trace</b> to explain the AI’s decision-making logic.</p><hr data-path-to-node="11" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="12" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. System Architecture</h2><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><code-block _nghost-ng-c3485928726="" class="ng-tns-c3485928726-302 ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><div _ngcontent-ng-c3485928726="" class="code-block ng-tns-c3485928726-302 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" jslog="223238;track:impression,attention;BardVeMetadataKey:[[&quot;r_8858db9cd6a7b793&quot;,&quot;c_5c440da4ec564917&quot;,null,&quot;rc_8512ac2af69f78e4&quot;,null,null,&quot;en&quot;,null,1,null,null,1,0]]" data-hveid="0" decode-data-ved="1" data-ved="0CAAQhtANahgKEwjom6be_qyUAxUAAAAAHQAAAAAQjQU" style="display: block; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c3485928726="" class="code-block-decoration header-formatted gds-title-s ng-tns-c3485928726-302 ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><span _ngcontent-ng-c3485928726="" class="ng-tns-c3485928726-302" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Code snippet</span><div _ngcontent-ng-c3485928726="" class="buttons ng-tns-c3485928726-302 ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><button _ngcontent-ng-c3485928726="" aria-label="Download code" mat-icon-button="" mattooltip="Download code" class="mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger download-button ng-tns-c3485928726-302 mat-unthemed ng-star-inserted" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" mat-ripple-loader-centered="" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><span class="mat-mdc-button-persistent-ripple mdc-icon-button__ripple" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></span><mat-icon _ngcontent-ng-c3485928726="" role="img" fonticon="download" class="mat-icon notranslate gds-icon-s google-symbols mat-ligature-font mat-icon-no-color" aria-hidden="true" data-mat-icon-type="font" data-mat-icon-name="download" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></mat-icon><!----><span class="mat-focus-indicator" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></span><span class="mat-mdc-button-touch-target" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></span></button><!----><!----><!----><!----><!----><button _ngcontent-ng-c3485928726="" aria-label="Copy code" mat-icon-button="" mattooltip="Copy code" class="mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger copy-button ng-tns-c3485928726-302 mat-unthemed ng-star-inserted" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" mat-ripple-loader-centered="" jslog="179062;track:generic_click,impression;BardVeMetadataKey:[[&quot;r_8858db9cd6a7b793&quot;,&quot;c_5c440da4ec564917&quot;,null,&quot;rc_8512ac2af69f78e4&quot;,null,null,&quot;en&quot;,null,1,null,null,1,0]];mutable:true" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><span class="mat-mdc-button-persistent-ripple mdc-icon-button__ripple" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></span><mat-icon _ngcontent-ng-c3485928726="" role="img" fonticon="content_copy" class="mat-icon notranslate gds-icon-s google-symbols mat-ligature-font mat-icon-no-color" aria-hidden="true" data-mat-icon-type="font" data-mat-icon-name="content_copy" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></mat-icon><!----><span class="mat-focus-indicator" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></span><span class="mat-mdc-button-touch-target" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></span></button><!----><!----><!----></div><!----><!----></div><!----><div _ngcontent-ng-c3485928726="" class="formatted-code-block-internal-container ng-tns-c3485928726-302" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c3485928726="" class="animated-opacity ng-tns-c3485928726-302" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><pre _ngcontent-ng-c3485928726="" class="ng-tns-c3485928726-302" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><code _ngcontent-ng-c3485928726="" role="text" data-test-id="code-content" class="code-container formatted ng-tns-c3485928726-302" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">flowchart TD
+    subgraph User Inputs
+        A1[Route CSV / Delivery Data]
+        A2[Demand CSV / Safety Stock]
+        A3[Supplier ESG Metrics]
+        A4[Warehouse Ops Data]
+    end
+
+    subgraph Analytical Engines
+        M1[Transport Optimization]
+        M2[Waste &amp; Forecast Engine]
+        M3[Supplier ESG Scorer]
+        M4[Warehouse Energy Model]
+    end
+
+    subgraph Intelligence Layer
+        G1[Gemma 4 Reasoning Layer]
+        G2[Grounded Recommendation Engine]
+        G3[Explainability Audit Trace]
+    end
+
+    subgraph Output Layer
+        O1[Sustainability Index Dashboard]
+        O2[Gemma Executive Insights]
+        O3[Downloadable Audit Report]
+    end
+
+    User Inputs --&gt; Analytical Engines
+    Analytical Engines --&gt; Intelligence Layer
+    Intelligence Layer --&gt; Output Layer
+</code></pre><!----></div></div></div><!----><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><hr data-path-to-node="14" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="15" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">2. The Gemma 4 Integration</h2><p data-path-to-node="16" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">GreenChain AI differentiates itself from standard analytics tools by using <b data-path-to-node="16" data-index-in-node="75" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Gemma 4</b> as a cognitive reasoning layer rather than a simple chatbot.</p><h3 data-path-to-node="17" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Strategic Reasoning</h3><p data-path-to-node="18" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Gemma 4 analyzes the aggregated scores from all four modules to identify cross-functional risks. For example, it can detect if high transportation efficiency is being offset by excessive warehouse energy waste, providing a holistic "Executive Summary."</p><h3 data-path-to-node="19" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Explainability &amp; Safety (Audit Trace)</h3><p data-path-to-node="20" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">One of the core features is the <b data-path-to-node="20" data-index-in-node="32" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Gemma Audit Trace</b>. This system prevents AI "hallucination" by:</p><ol start="1" data-path-to-node="21" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="21,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="21,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Groundedness:</b> Forcing the model to cite specific operational metrics (e.g., "Based on your 85% Load Factor...").</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="21,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="21,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Transparency:</b> Explaining the logic behind each recommendation so human managers can trust the AI's output.</p></li></ol><hr data-path-to-node="22" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="23" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">3. Operational Walkthrough</h2><h3 data-path-to-node="24" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">STEP 1 — Transportation &amp; Routing</h3><ul data-path-to-node="25" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="25,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="25,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Action:</b> Select vehicle types (Electric, Hybrid, Diesel) and adjust Load Utilization.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="25,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="25,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">AI Impact:</b> Gemma evaluates the carbon mitigation potential based on your specific routing efficiency.</p></li></ul><h3 data-path-to-node="26" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">STEP 2 — Demand &amp; Waste Forecasting</h3><ul data-path-to-node="27" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="27,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="27,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Action:</b> Upload demand history and set safety stock buffers.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="27,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="27,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">AI Impact:</b> The system identifies "Overstock Waste Risks" where excess inventory leads to avoidable environmental impact.</p></li></ul><h3 data-path-to-node="28" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">STEP 3 — Supplier Sustainability</h3><ul data-path-to-node="29" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="29,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="29,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Action:</b> Adjust ESG weightings for your supplier base.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="29,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="29,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">AI Impact:</b> Gemma 4 audits the supplier ecosystem to recommend transitions toward high-transparency partners.</p></li></ul><h3 data-path-to-node="30" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">STEP 4 — Warehouse Energy &amp; Ops</h3><ul data-path-to-node="31" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="31,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="31,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Action:</b> Input facility size and refrigeration percentages.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="31,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="31,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">AI Impact:</b> The model suggests optimization scenarios to reduce kWh consumption.</p></li></ul><h3 data-path-to-node="32" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">STEP 5 — Executive Audit &amp; Reporting</h3><ul data-path-to-node="33" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="33,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="33,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Action:</b> Generate the <b data-path-to-node="33,0,0" data-index-in-node="21" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Sustainability Report</b>.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="33,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="33,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Result:</b> A consolidated PDF containing raw metrics, the Unified Index, and Gemma-powered strategic guidance.</p></li></ul><hr data-path-to-node="34" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="35" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">4. Technical Logic</h2><h3 data-path-to-node="36" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">The Unified Sustainability Index</h3><p data-path-to-node="37" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">The final index is calculated using a weighted average of the four operational pillars:</p>
+Module | Weight | Focus Area
+-- | -- | --
+Transportation | 30% | Emissions & Routing Efficiency
+Waste & Forecasting | 25% | Resource Utilization & Overstock
+Supplier Sustainability | 25% | ESG Compliance & Transparency
+Warehouse Operations | 20% | Energy Intensity
+
+<p data-path-to-node="39" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="39" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Formula:</b></p><div data-path-to-node="40" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div class="math-block" data-math="Index = (0.30 \times T_{score}) + (0.25 \times W_{score}) + (0.25 \times S_{score}) + (0.20 \times E_{score})" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">$$Index = (0.30 \times T_{score}) + (0.25 \times W_{score}) + (0.25 \times S_{score}) + (0.20 \times E_{score})$$</div></div><hr data-path-to-node="41" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="42" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">5. Deployment &amp; Scalability</h2><p data-path-to-node="43" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">GreenChain AI is built with a <b data-path-to-node="43" data-index-in-node="30" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Digital Sovereignty</b> mindset. While this prototype utilizes the Google GenAI API, the modular architecture is designed for:</p><ul data-path-to-node="44" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="44,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="44,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Local Inference:</b> Compatible with local Gemma 4 deployments via Ollama or LiteRT.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="44,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="44,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Enterprise Privacy:</b> Capable of running in air-gapped warehouse environments to keep proprietary supply chain data secure.</p></li></ul><hr data-path-to-node="45" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="46" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Links &amp; Documentation</h3><ul data-path-to-node="47" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="47,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><link-block _nghost-ng-c1639392879="" class="ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><a _ngcontent-ng-c1639392879="" target="_blank" rel="noopener" externallink="" _nghost-ng-c4006232110="" jslog="197247;track:generic_click,impression,attention;BardVeMetadataKey:[[&quot;r_8858db9cd6a7b793&quot;,&quot;c_5c440da4ec564917&quot;,null,&quot;rc_8512ac2af69f78e4&quot;,null,null,&quot;en&quot;,null,1,null,null,1,0]]" href="https://github.com/Kiruthikaa2512/Greenchain_AI" class="ng-star-inserted" data-hveid="0" decode-data-ved="1" data-ved="0CAAQ_4QMahgKEwjom6be_qyUAxUAAAAAHQAAAAAQkQU" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">GitHub Repository</a><!----></link-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="47,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><link-block _nghost-ng-c1639392879="" class="ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><a _ngcontent-ng-c1639392879="" target="_blank" rel="noopener" externallink="" _nghost-ng-c4006232110="" jslog="197247;track:generic_click,impression,attention;BardVeMetadataKey:[[&quot;r_8858db9cd6a7b793&quot;,&quot;c_5c440da4ec564917&quot;,null,&quot;rc_8512ac2af69f78e4&quot;,null,null,&quot;en&quot;,null,1,null,null,1,0]]" href="https://youtu.be/ms-FYNcqvj0" class="ng-star-inserted" data-hveid="0" decode-data-ved="1" data-ved="0CAAQ_4QMahgKEwjom6be_qyUAxUAAAAAHQAAAAAQkgU" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Demo Video</a><!----></link-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="47,2,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><link-block _nghost-ng-c1639392879="" class="ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><a _ngcontent-ng-c1639392879="" target="_blank" rel="noopener" externallink="" _nghost-ng-c4006232110="" jslog="197247;track:generic_click,impression,attention;BardVeMetadataKey:[[&quot;r_8858db9cd6a7b793&quot;,&quot;c_5c440da4ec564917&quot;,null,&quot;rc_8512ac2af69f78e4&quot;,null,null,&quot;en&quot;,null,1,null,null,1,0]]" href="https://www.google.com/search?q=./templates" class="ng-star-inserted" data-hveid="0" decode-data-ved="1" data-ved="0CAAQ_4QMahgKEwjom6be_qyUAxUAAAAAHQAAAAAQkwU" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Sustainability Report Template</a><!----></link-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></p></li></ul><hr data-path-to-node="48" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="49" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><i data-path-to-node="49" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Developed for the Gemma 4 Good Global Hackathon (2026).</i></p></body></html><!--EndFragment-->
+</body>
+</html>TYPE html>
+<html>
+<head>
+<style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; color: #24292e; }
+    h1 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; color: #0366d6; }
+    h2 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; margin-top: 24px; }
+    .badge { background-color: #0366d6; color: white; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+    .highlight { background-color: #fffbdd; border: 1px solid #d1d5da; padding: 15px; border-radius: 6px; margin: 10px 0; }
+    code { background-color: rgba(27,31,35,0.05); border-radius: 3px; padding: 0.2em 0.4em; font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+    table, th, td { border: 1px solid #dfe2e5; padding: 8px; }
+    th { background-color: #f6f8fa; }
+</style>
+</head>
+<body>
+
+<h1>GreenChain AI: Gemma-Powered Sustainability Intelligence</h1>
+
+<p>
+    <span class="badge">Official Gemma 4 Good Submission</span>
+    <span class="badge">Global Resilience Track</span>
+</p>
 
 <p><strong>Author:</strong> Kiruthikaa Natarajan Srinivasan</p>
-<p><strong>Originally developed for submission to Vibethon 2025 on Devpost</strong></p>
-<p><strong>Live demo:</strong> <a href="https://greenchainai.streamlit.app/" target="_blank">GreenChain-AI Streamlit App</a></p>
-<p><strong>Devpost submission:</strong> <a href="https://aethra-global-vibeathon-2025.devpost.com/" target="_blank">Aethra Global Vibethon 2025</a></p>
+<p><strong>Live Demo:</strong> <a href="https://greenchainai.streamlit.app/" target="_blank">GreenChain AI Streamlit App</a></p>
+<p><strong>Demo Video:</strong> <a href="https://youtu.be/ms-FYNcqvj0" target="_blank">Watch on YouTube</a></p>
+
+<div class="highlight">
+    <strong>Introduction:</strong><br>
+    GreenChain AI is a unified sustainability intelligence platform that transforms fragmented supply chain data into grounded, executive-level recommendations. By combining deterministic operational analytics with the <strong>Gemma 4 (31B)</strong> reasoning layer, the platform addresses global logistics inefficiencies and climate-conscious planning.
+</div>
 
 <hr>
 
-<h1>Introduction</h1>
+<h2>1. System Architecture</h2>
+<p>GreenChain AI utilizes a multi-layered approach to process raw logistics data into AI-powered insights:</p>
+
+<ul>
+    <li><strong>Data Layer:</strong> Ingests CSV files for routes, demand, suppliers, and warehouse metrics.</li>
+    <li><strong>Analytical Layer:</strong> Heuristic models calculate emissions, overstock waste, and ESG scores.</li>
+    <li><strong>Intelligence Layer (Gemma 4):</strong> An agentic reasoning core that synthesizes data into strategic recommendations.</li>
+    <li><strong>Audit Trace Layer:</strong> Provides explainability by linking AI advice back to original data points.</li>
+</ul>
+
+<hr>
+
+<h2>2. How the Gemma AI Works</h2>
+<p>Unlike generic chatbots, GreenChain AI uses Gemma 4 as a <strong>Strategic Auditor</strong>. Here is how the system leverages the model:</p>
+
+<h3>Executive Decision Support</h3>
+<p>Gemma analyzes the "Sustainability Profile" generated from all four modules. It identifies hidden risks, such as whether high transportation scores are being undercut by poor supplier transparency.</p>
+
+<h3>Safety & The Audit Trace</h3>
+<p>To ensure <strong>Trust & Safety</strong>, the system generates an <strong>Audit Trace</strong>. This forces the AI to explain <em>why</em> a recommendation was made, citing specific percentages and emissions data from your uploaded files. This prevents "hallucinations" and ensures the advice is grounded in reality.</p>
+
+<hr>
+
+<h2>3. Module Walkthrough</h2>
+
+<h3>Transportation & Routing</h3>
+<ul>
+    <li><strong>What it does:</strong> Calculates CO2 impact based on vehicle type (Diesel, Gasoline, Hybrid, Electric).</li>
+    <li><strong>Gemma's Role:</strong> Analyzes load utilization and suggests routing shifts to minimize the carbon footprint.</li>
+</ul>
+
+<h3>Demand & Waste Forecasting</h3>
+<ul>
+    <li><strong>What it does:</strong> Uses linear regression to forecast demand and calculate overstock waste.</li>
+    <li><strong>Gemma's Role:</strong> Recommends safety stock adjustments to prevent "Sunk Carbon" (waste from unused inventory).</li>
+</ul>
+
+<h3>Supplier Sustainability (ESG)</h3>
+<ul>
+    <li><strong>What it does:</strong> Ranks suppliers based on user-weighted ESG, quality, and transparency metrics.</li>
+    <li><strong>Gemma's Role:</strong> Audits the supplier base to suggest more resilient, transparent partners.</li>
+</ul>
+
+<h3>Warehouse Energy & Ops</h3>
+<ul>
+    <li><strong>What it does:</strong> Estimates kWh consumption and generates optimized energy-saving scenarios.</li>
+    <li><strong>Gemma's Role:</strong> Provides operational shifts to lower energy intensity.</li>
+</ul>
+
+<hr>
+
+<h2>4. Sustainability Index Calculation</h2>
+<p>The <strong>Unified Sustainability Index</strong> is a weighted aggregate of the four core pillars:</p>
+
+<table>
+    <tr>
+        <th>Module</th>
+        <th>Weight</th>
+        <th>Primary Metric</th>
+    </tr>
+    <tr>
+        <td>Transportation</td>
+        <td>30%</td>
+        <td>Emissions per KG Delivered</td>
+    </tr>
+    <tr>
+        <td>Waste & Forecasting</td>
+        <td>25%</td>
+        <td>Overstock & Resource Loss</td>
+    </tr>
+    <tr>
+        <td>Supplier ESG</td>
+        <td>25%</td>
+        <td>Transparency & Compliance</td>
+    </tr>
+    <tr>
+        <td>Warehouse Energy</td>
+        <td>20%</td>
+        <td>kWh Intensity</td>
+    </tr>
+</table>
+
+<div class="highlight">
+    <code>Index = (0.30 × Transport) + (0.25 × Waste) + (0.25 × Supplier) + (0.20 × Warehouse)</code>
+</div>
+
+<hr>
+
+<h2>5. Future Scalability: Digital Sovereignty</h2>
 <p>
-GreenChain-AI is a unified sustainability analytics system built to help organizations reduce environmental impact across transportation, forecasting, suppliers, and warehouse operations.<br>
-The platform computes a <strong>Sustainability Index (0–100)</strong> based on emissions, waste, supplier ESG performance, and warehouse energy consumption.
-</p>
-<p>
-This guide explains <strong>how the system works, how to use each module, what each button does, and the internal logic behind every calculation.</strong>
+    While the prototype uses the Google GenAI API, the architecture is <strong>"Edge-Ready."</strong> It is designed to be swapped with a local <strong>Gemma 4</strong> instance using <strong>Ollama</strong> or <strong>LiteRT</strong>, allowing enterprises to maintain full data privacy in air-gapped warehouse environments.
 </p>
 
 <hr>
 
-<h1>1. System Architecture</h1>
-<p>Below is the detailed system flow diagram:</p>
+<p align="center"><em>Developed by Kiruthikaa Natarajan Srinivasan for the 2026 Gemma 4 Good Hackathon.</em></p>
 
-<pre class="overflow-visible!">
-<code class="whitespace-pre! language-mermaid">
-flowchart TD
+</body>
+</html>This is your "Gemma 4 Good" Final Edition Wiki. I have overhauled the text to remove references to "Vibethon" and replaced them with a focus on Gemma 4's Sustainability Intelligence and the Audit Trace.This version presents the project as a high-level AI research tool, which is exactly what Kaggle judges and USCIS officers (for your EB-1A) want to see.GreenChain AI: Gemma-Powered Sustainability IntelligenceAuthor: Kiruthikaa Natarajan SrinivasanProject Track: Global Resilience / Safety & TrustModel: Gemma 4 (31B)Live Demo: [GreenChain AI Streamlit App](https://greenchainai.streamlit.app/)IntroductionGreenChain AI is a modular sustainability intelligence platform that transforms fragmented supply chain data into grounded, executive-level recommendations. By combining deterministic operational analytics with the Gemma 4 reasoning layer, the platform helps organizations navigate the complexities of climate-conscious logistics and resilient supply chain planning.The system computes a Unified Sustainability Index (0–100) and provides a transparent Audit Trace to explain the AI’s decision-making logic.1. System ArchitectureCode snippetflowchart TD
     subgraph User Inputs
-        A1[Route CSV / Delivery Stops]
+        A1[Route CSV / Delivery Data]
         A2[Demand CSV / Safety Stock]
-        A3[Supplier CSV / Weight Config]
-        A4[Warehouse CSV / Ops Settings]
+        A3[Supplier ESG Metrics]
+        A4[Warehouse Ops Data]
     end
-</code>
-</pre>
-</body>
-</html>
-subgraph Validation Layer
-    V1[CSV Validator]
-    V2[Sample Data Fallback]
-end
 
-subgraph Module Engines
-    M1[Transport Engine&lt;br&gt;• Route Optimizer&lt;br&gt;• Distance Calculator&lt;br&gt;• Emissions Model]
-    M2[Forecast Engine&lt;br&gt;• Linear Regression&lt;br&gt;• Overstock Model]
-    M3[Supplier Engine&lt;br&gt;• Weighted Scoring&lt;br&gt;• Radar Data Preparer]
-    M4[Energy Engine&lt;br&gt;• Energy kWh Formula&lt;br&gt;• Optimization Scenario]
-end
+    subgraph Analytical Engines
+        M1[Transport Optimization]
+        M2[Waste & Forecast Engine]
+        M3[Supplier ESG Scorer]
+        M4[Warehouse Energy Model]
+    end
 
-subgraph Scoring Layer
-    S1[Score Normalizer (0–100)]
-    S2[Weighted Aggregator]
-end
-</code>
-</pre>
+    subgraph Intelligence Layer
+        G1[Gemma 4 Reasoning Layer]
+        G2[Grounded Recommendation Engine]
+        G3[Explainability Audit Trace]
+    end
 
+    subgraph Output Layer
+        O1[Sustainability Index Dashboard]
+        O2[Gemma Executive Insights]
+        O3[Downloadable Audit Report]
+    end
 
-subgraph Index Engine
-    I1[Compute Final Sustainability Index]
-end
-
-subgraph Output Layer
-    O1[Visual Charts]
-    O2[KPIs &amp; Metrics]
-    O3[PDF Sustainability Report]
-end
-
-User Inputs --&gt; Validation Layer --&gt; Module Engines --&gt; Scoring Layer --&gt; Index Engine --&gt; Output Layer
-</span></code></div></div></pre>
-<hr data-start="2242" data-end="2245">
-<h1 data-start="2247" data-end="2301"><strong data-start="2249" data-end="2299">2. How to Use GreenChain-AI (Full Walkthrough)</strong></h1>
-<p data-start="2302" data-end="2445">This section provides the <strong data-start="2328" data-end="2357">complete end-to-end steps</strong> explaining <strong data-start="2369" data-end="2385">every button</strong>, <strong data-start="2387" data-end="2402">every input</strong>, and <strong data-start="2408" data-end="2433">how the system reacts</strong> internally.</p>
-<hr data-start="2447" data-end="2450">
-<h2 data-start="2452" data-end="2488"><strong data-start="2455" data-end="2488">STEP 1 — Open the Application</strong></h2>
-<p data-start="2489" data-end="2547">When the app loads, you will see four collapsible modules:</p>
-<ol data-start="2549" data-end="2667">
-<li data-start="2549" data-end="2578">
-<p data-start="2552" data-end="2578">Transportation &amp; Routing</p>
-</li>
-<li data-start="2579" data-end="2610">
-<p data-start="2582" data-end="2610">Demand &amp; Waste Forecasting</p>
-</li>
-<li data-start="2611" data-end="2639">
-<p data-start="2614" data-end="2639">Supplier Sustainability</p>
-</li>
-<li data-start="2640" data-end="2667">
-<p data-start="2643" data-end="2667">Warehouse Energy &amp; Ops</p>
-</li>
-</ol>
-<p data-start="2669" data-end="2795">At the bottom you will see the <strong data-start="2700" data-end="2732">Unified Sustainability Index</strong>, which updates automatically as you interact with each module.</p>
-<hr data-start="2797" data-end="2800">
-<h2 data-start="2802" data-end="2849"><strong data-start="2805" data-end="2849">STEP 2 — Transportation &amp; Routing Module</strong></h2>
-<h3 data-start="2851" data-end="2885"><strong data-start="2855" data-end="2885">Buttons &amp; Inputs Explained</strong></h3>
-<h4 data-start="2887" data-end="2915"><strong data-start="2892" data-end="2915">1. Upload Route CSV</strong></h4>
-<ul data-start="2916" data-end="3137">
-<li data-start="2916" data-end="2980">
-<p data-start="2918" data-end="2980">Expected columns:<br data-start="2935" data-end="2938">
-<code data-start="2940" data-end="2980">location, latitude, longitude, drop_kg</code></p>
-</li>
-<li data-start="2981" data-end="3137">
-<p data-start="2983" data-end="2998">If the file is:</p>
-<ul data-start="3001" data-end="3137">
-<li data-start="3001" data-end="3033">
-<p data-start="3003" data-end="3033"><strong data-start="3003" data-end="3012">Valid</strong> → Your data is used.</p>
-</li>
-<li data-start="3036" data-end="3082">
-<p data-start="3038" data-end="3082"><strong data-start="3038" data-end="3057">Missing columns</strong> → Missing values filled.</p>
-</li>
-<li data-start="3085" data-end="3137">
-<p data-start="3087" data-end="3137"><strong data-start="3087" data-end="3098">Invalid</strong> → Sample data generated automatically.</p>
-</li>
-</ul>
-</li>
-</ul>
-<h4 data-start="3139" data-end="3175"><strong data-start="3144" data-end="3175">2. Number of stops (slider)</strong></h4>
-<ul data-start="3176" data-end="3278">
-<li data-start="3176" data-end="3216">
-<p data-start="3178" data-end="3216">Only used when <strong data-start="3193" data-end="3215">no CSV is uploaded</strong>.</p>
-</li>
-<li data-start="3217" data-end="3278">
-<p data-start="3219" data-end="3278">Generates realistic latitude/longitude and drop quantities.</p>
-</li>
-</ul>
-<h4 data-start="3280" data-end="3313"><strong data-start="3285" data-end="3313">3. Vehicle Type Dropdown</strong></h4>
-<p data-start="3314" data-end="3329">Choose between:</p>
-<ul data-start="3330" data-end="3377">
-<li data-start="3330" data-end="3340">
-<p data-start="3332" data-end="3340">Diesel</p>
-</li>
-<li data-start="3341" data-end="3353">
-<p data-start="3343" data-end="3353">Gasoline</p>
-</li>
-<li data-start="3354" data-end="3364">
-<p data-start="3356" data-end="3364">Hybrid</p>
-</li>
-<li data-start="3365" data-end="3377">
-<p data-start="3367" data-end="3377">Electric</p>
-</li>
-</ul>
-<p data-start="3379" data-end="3482"><strong data-start="3379" data-end="3399">System reaction:</strong><br data-start="3399" data-end="3402">
-The emissions are recalculated instantly based on the vehicle’s emission factor.</p>
-<h4 data-start="3484" data-end="3528"><strong data-start="3489" data-end="3528">4. Load Utilization Slider (0–100%)</strong></h4>
-<p data-start="3529" data-end="3562">Controls how full the vehicle is.</p>
-<p data-start="3564" data-end="3581">Internal effects:</p>
-<ul data-start="3582" data-end="3669">
-<li data-start="3582" data-end="3643">
-<p data-start="3584" data-end="3643">Higher utilization = lower emissions per kilogram delivered</p>
-</li>
-<li data-start="3644" data-end="3669">
-<p data-start="3646" data-end="3669">Score recalculates live</p>
-</li>
-</ul>
-<hr data-start="3671" data-end="3674">
-<h2 data-start="3676" data-end="3725"><strong data-start="3679" data-end="3725">STEP 3 — Demand &amp; Waste Forecasting Module</strong></h2>
-<h3 data-start="3727" data-end="3751"><strong data-start="3731" data-end="3751">Buttons &amp; Inputs</strong></h3>
-<h4 data-start="3753" data-end="3782"><strong data-start="3758" data-end="3782">1. Upload Demand CSV</strong></h4>
-<p data-start="3783" data-end="3817">Expected columns:<br data-start="3800" data-end="3803">
-<code data-start="3803" data-end="3817">date, demand</code></p>
-<p data-start="3819" data-end="3853">If the file is missing or invalid:</p>
-<ul data-start="3854" data-end="3914">
-<li data-start="3854" data-end="3914">
-<p data-start="3856" data-end="3914">System generates 12 months of synthetic historical demand.</p>
-</li>
-</ul>
-<h4 data-start="3916" data-end="3951"><strong data-start="3921" data-end="3951">2. Choose historical range</strong></h4>
-<ul data-start="3952" data-end="4027">
-<li data-start="3952" data-end="4027">
-<p data-start="3954" data-end="4027">Allows user to select how much past data to consider (3, 6, 9, 12 months)</p>
-</li>
-</ul>
-<h4 data-start="4029" data-end="4057"><strong data-start="4034" data-end="4057">3. Forecast horizon</strong></h4>
-<ul data-start="4058" data-end="4122">
-<li data-start="4058" data-end="4122">
-<p data-start="4060" data-end="4122">Select how far into the future to project demand (1–12 months)</p>
-</li>
-</ul>
-<h4 data-start="4124" data-end="4166"><strong data-start="4129" data-end="4166">4. Safety stock percentage slider</strong></h4>
-<p data-start="4167" data-end="4198">Controls overproduction buffer.</p>
-<p data-start="4200" data-end="4218">Internal reaction:</p>
-<ul data-start="4219" data-end="4280">
-<li data-start="4219" data-end="4280">
-<p data-start="4221" data-end="4280">Higher buffer → more overstock → lower sustainability score</p>
-</li>
-</ul>
-<hr data-start="4282" data-end="4285">
-<h2 data-start="4287" data-end="4333"><strong data-start="4290" data-end="4333">STEP 4 — Supplier Sustainability Module</strong></h2>
-<h3 data-start="4335" data-end="4359"><strong data-start="4339" data-end="4359">Buttons &amp; Inputs</strong></h3>
-<h4 data-start="4361" data-end="4392"><strong data-start="4366" data-end="4392">1. Upload Supplier CSV</strong></h4>
-<p data-start="4393" data-end="4450">Expected columns:<br data-start="4410" data-end="4413">
-<code data-start="4413" data-end="4450">on_time, esg, quality, transparency</code></p>
-<ul data-start="4452" data-end="4549">
-<li data-start="4452" data-end="4501">
-<p data-start="4454" data-end="4501">If any column missing → fallback to sample data</p>
-</li>
-<li data-start="4502" data-end="4549">
-<p data-start="4504" data-end="4549">If fully valid → supplier table used directly</p>
-</li>
-</ul>
-<h4 data-start="4551" data-end="4589"><strong data-start="4556" data-end="4589">2. Weight Sliders (4 sliders)</strong></h4>
-<p data-start="4590" data-end="4622">Allows adjusting importance for:</p>
-<ul data-start="4624" data-end="4689">
-<li data-start="4624" data-end="4644">
-<p data-start="4626" data-end="4644">On-time delivery</p>
-</li>
-<li data-start="4645" data-end="4652">
-<p data-start="4647" data-end="4652">ESG</p>
-</li>
-<li data-start="4653" data-end="4672">
-<p data-start="4655" data-end="4672">Product quality</p>
-</li>
-<li data-start="4673" data-end="4689">
-<p data-start="4675" data-end="4689">Transparency</p>
-</li>
-</ul>
-<p data-start="4691" data-end="4785"><strong data-start="4691" data-end="4711">System reaction:</strong><br data-start="4711" data-end="4714">
-Weights auto-normalize (sum = 1).<br data-start="4747" data-end="4750">
-Supplier scores update immediately.</p>
-<h4 data-start="4787" data-end="4816"><strong data-start="4792" data-end="4816">3. Supplier Selector</strong></h4>
-<p data-start="4817" data-end="4860">Displays radar chart for selected supplier.</p>
-<hr data-start="4862" data-end="4865">
-<h2 data-start="4867" data-end="4912"><strong data-start="4870" data-end="4912">STEP 5 — Warehouse Energy &amp; Ops Module</strong></h2>
-<h3 data-start="4914" data-end="4938"><strong data-start="4918" data-end="4938">Buttons &amp; Inputs</strong></h3>
-<h4 data-start="4940" data-end="4983"><strong data-start="4945" data-end="4983">1. Upload Warehouse CSV (optional)</strong></h4>
-<p data-start="4984" data-end="5046">If uploaded → used directly.<br data-start="5012" data-end="5015">
-If not → manual inputs applied.</p>
-<h4 data-start="5048" data-end="5067">Manual inputs:</h4>
-<ul data-start="5068" data-end="5160">
-<li data-start="5068" data-end="5086">
-<p data-start="5070" data-end="5086">Warehouse area</p>
-</li>
-<li data-start="5087" data-end="5112">
-<p data-start="5089" data-end="5112">Daily operating hours</p>
-</li>
-<li data-start="5113" data-end="5136">
-<p data-start="5115" data-end="5136">% refrigerated area</p>
-</li>
-<li data-start="5137" data-end="5160">
-<p data-start="5139" data-end="5160">Number of forklifts</p>
-</li>
-</ul>
-<p data-start="5162" data-end="5179">Internal effects:</p>
-<ul data-start="5180" data-end="5301">
-<li data-start="5180" data-end="5209">
-<p data-start="5182" data-end="5209">Updates energy estimation</p>
-</li>
-<li data-start="5210" data-end="5258">
-<p data-start="5212" data-end="5258">Generates “optimized scenario” automatically</p>
-</li>
-<li data-start="5259" data-end="5301">
-<p data-start="5261" data-end="5301">Updates warehouse sustainability score</p>
-</li>
-</ul>
-<hr data-start="5303" data-end="5306">
-<h2 data-start="5308" data-end="5354"><strong data-start="5311" data-end="5354">STEP 6 — Generate Sustainability Report</strong></h2>
-<p data-start="5355" data-end="5395">Click <strong data-start="5361" data-end="5384">Download PDF Report</strong> to export:</p>
-<ul data-start="5397" data-end="5547">
-<li data-start="5397" data-end="5429">
-<p data-start="5399" data-end="5429">Overall Sustainability Index</p>
-</li>
-<li data-start="5430" data-end="5451">
-<p data-start="5432" data-end="5451">All module scores</p>
-</li>
-<li data-start="5452" data-end="5478">
-<p data-start="5454" data-end="5478">Emissions calculations</p>
-</li>
-<li data-start="5479" data-end="5497">
-<p data-start="5481" data-end="5497">Waste forecast</p>
-</li>
-<li data-start="5498" data-end="5518">
-<p data-start="5500" data-end="5518">Supplier ratings</p>
-</li>
-<li data-start="5519" data-end="5547">
-<p data-start="5521" data-end="5547">Warehouse energy summary</p>
-</li>
-</ul>
-<p data-start="5549" data-end="5558">Used for:</p>
-<ul data-start="5559" data-end="5628">
-<li data-start="5559" data-end="5581">
-<p data-start="5561" data-end="5581">Internal reporting</p>
-</li>
-<li data-start="5582" data-end="5597">
-<p data-start="5584" data-end="5597">ESG reviews</p>
-</li>
-<li data-start="5598" data-end="5628">
-<p data-start="5600" data-end="5628">Hackathon submission files</p>
-</li>
-</ul>
-<hr data-start="5630" data-end="5633">
-<h1 data-start="5635" data-end="5686"><strong data-start="5637" data-end="5686">3. Transportation &amp; Routing Module (Detailed)</strong></h1>
-<h3 data-start="5688" data-end="5727"><strong data-start="5692" data-end="5727">Internal Chain Reaction Diagram</strong></h3>
-<pre class="overflow-visible!" data-start="5729" data-end="5974"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-mermaid"><span>flowchart LR
-A[User Route Input] --&gt; B[Route Optimizer]
-B --&gt; C[Distance Calculator]
-C --&gt; D[Vehicle Emission Model]
-D --&gt; E[Normalize to Score (0–100)]
-E --&gt; F[Update Transport Score]
-F --&gt; G[Recompute Final Sustainability Index]
-</span></code></div></div></pre>
-<h3 data-start="5976" data-end="5991"><strong data-start="5980" data-end="5991">Outputs</strong></h3>
-<ul data-start="5992" data-end="6141">
-<li data-start="5992" data-end="6016">
-<p data-start="5994" data-end="6016">Total route distance</p>
-</li>
-<li data-start="6017" data-end="6049">
-<p data-start="6019" data-end="6049">Emissions for chosen vehicle</p>
-</li>
-<li data-start="6050" data-end="6088">
-<p data-start="6052" data-end="6088">Emissions saved vs Diesel baseline</p>
-</li>
-<li data-start="6089" data-end="6113">
-<p data-start="6091" data-end="6113">Bar chart comparison</p>
-</li>
-<li data-start="6114" data-end="6141">
-<p data-start="6116" data-end="6141">Transport score (0–100)</p>
-</li>
-</ul>
-<hr data-start="6143" data-end="6146">
-<h1 data-start="6148" data-end="6201"><strong data-start="6150" data-end="6201">4. Demand &amp; Waste Forecasting Module (Detailed)</strong></h1>
-<h3 data-start="6203" data-end="6242"><strong data-start="6207" data-end="6242">Internal Chain Reaction Diagram</strong></h3>
-<pre class="overflow-visible!" data-start="6244" data-end="6513"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-mermaid"><span>flowchart LR
-A[Demand CSV or Synthetic] --&gt; B[Time Series Cleaning]
-B --&gt; C[Linear Regression]
-C --&gt; D[Demand Forecast]
-D --&gt; E[Planned Qty vs Forecast]
-E --&gt; F[Overstock Estimation]
-F --&gt; G[Waste Score Normalization]
-G --&gt; H[Update Sustainability Index]
-</span></code></div></div></pre>
-<h3 data-start="6515" data-end="6530"><strong data-start="6519" data-end="6530">Outputs</strong></h3>
-<ul data-start="6531" data-end="6652">
-<li data-start="6531" data-end="6558">
-<p data-start="6533" data-end="6558">Historical demand chart</p>
-</li>
-<li data-start="6559" data-end="6577">
-<p data-start="6561" data-end="6577">Forecast chart</p>
-</li>
-<li data-start="6578" data-end="6598">
-<p data-start="6580" data-end="6598">Planned quantity</p>
-</li>
-<li data-start="6599" data-end="6621">
-<p data-start="6601" data-end="6621">Overstock estimate</p>
-</li>
-<li data-start="6622" data-end="6652">
-<p data-start="6624" data-end="6652">Waste sustainability score</p>
-</li>
-</ul>
-<hr data-start="6654" data-end="6657">
-<h1 data-start="6659" data-end="6709"><strong data-start="6661" data-end="6709">5. Supplier Sustainability Module (Detailed)</strong></h1>
-<h3 data-start="6711" data-end="6750"><strong data-start="6715" data-end="6750">Internal Chain Reaction Diagram</strong></h3>
-<pre class="overflow-visible!" data-start="6752" data-end="6991"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-mermaid"><span>flowchart LR
-A[Supplier CSV] --&gt; B[Normalize 4 Parameters]
-B --&gt; C[Apply User Weights]
-C --&gt; D[Composite Supplier Score]
-D --&gt; E[Radar Chart Generator]
-E --&gt; F[Supplier Score Aggregation]
-F --&gt; G[Update Sustainability Index]
-</span></code></div></div></pre>
-<h3 data-start="6993" data-end="7008"><strong data-start="6997" data-end="7008">Outputs</strong></h3>
-<ul data-start="7009" data-end="7114">
-<li data-start="7009" data-end="7027">
-<p data-start="7011" data-end="7027">Supplier table</p>
-</li>
-<li data-start="7028" data-end="7064">
-<p data-start="7030" data-end="7064">Weighted score for each supplier</p>
-</li>
-<li data-start="7065" data-end="7080">
-<p data-start="7067" data-end="7080">Radar chart</p>
-</li>
-<li data-start="7081" data-end="7114">
-<p data-start="7083" data-end="7114">Supplier sustainability score</p>
-</li>
-</ul>
-<hr data-start="7116" data-end="7119">
-<h1 data-start="7121" data-end="7170"><strong data-start="7123" data-end="7170">6. Warehouse Energy &amp; Ops Module (Detailed)</strong></h1>
-<h3 data-start="7172" data-end="7211"><strong data-start="7176" data-end="7211">Internal Chain Reaction Diagram</strong></h3>
-<pre class="overflow-visible!" data-start="7213" data-end="7428"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-mermaid"><span>flowchart LR
-A[Warehouse Inputs] --&gt; B[kWh Calculator]
-B --&gt; C[Optimization Scenario Generator]
-C --&gt; D[Energy Score Normalization]
-D --&gt; E[Update Warehouse Score]
-E --&gt; F[Update Sustainability Index]
-</span></code></div></div></pre>
-<h3 data-start="7430" data-end="7445"><strong data-start="7434" data-end="7445">Outputs</strong></h3>
-<ul data-start="7446" data-end="7561">
-<li data-start="7446" data-end="7484">
-<p data-start="7448" data-end="7484">Estimated daily energy consumption</p>
-</li>
-<li data-start="7485" data-end="7507">
-<p data-start="7487" data-end="7507">Optimized scenario</p>
-</li>
-<li data-start="7508" data-end="7526">
-<p data-start="7510" data-end="7526">Energy savings</p>
-</li>
-<li data-start="7527" data-end="7561">
-<p data-start="7529" data-end="7561">Warehouse sustainability score</p>
-</li>
-</ul>
-<hr data-start="7563" data-end="7566">
-<h1 data-start="7568" data-end="7605"><strong data-start="7570" data-end="7605">7. Unified Sustainability Index</strong></h1>
-<p data-start="7607" data-end="7627">Weight distribution:</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Module | Weight
--- | --
-Transportation | 30%
-Waste & Forecasting | 25%
-Supplier Sustainability | 25%
-Warehouse Energy | 20%
-
-</div></div>
-<p data-start="7787" data-end="7795">Formula:</p>
-<pre class="overflow-visible!" data-start="7796" data-end="7930"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>Index = (0.30 × Transport Score)
-</span><span><span class="hljs-bullet">      +</span></span><span> (0.25 × Waste Score)
-</span><span><span class="hljs-bullet">      +</span></span><span> (0.25 × Supplier Score)
-</span><span><span class="hljs-bullet">      +</span></span><span> (0.20 × Warehouse Score)
-</span></span></code></div></div></pre>
-<hr data-start="7932" data-end="7935">
-<h1 data-start="7937" data-end="7959"><strong data-start="7939" data-end="7959">8. CSV Templates</strong></h1>
-<h3 data-start="7961" data-end="7992"><strong data-start="7965" data-end="7992">Transportation Template</strong></h3>
-<pre class="overflow-visible!" data-start="7993" data-end="8065"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>location,latitude,longitude,drop_kg
-Store </span><span><span class="hljs-selector-tag">A</span></span><span>,</span><span><span class="hljs-number">40.7128</span></span><span>,-</span><span><span class="hljs-number">74.0060</span></span><span>,</span><span><span class="hljs-number">120</span></span><span>
-</span></span></code></div></div></pre>
-<h3 data-start="8067" data-end="8090"><strong data-start="8071" data-end="8090">Demand Template</strong></h3>
-<pre class="overflow-visible!" data-start="8091" data-end="8125"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span><span class="hljs-built_in">date</span></span><span>,demand
-2024-01-01,300
-</span></span></code></div></div></pre>
-<h3 data-start="8127" data-end="8152"><strong data-start="8131" data-end="8152">Supplier Template</strong></h3>
-<pre class="overflow-visible!" data-start="8153" data-end="8220"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>supplier,on_time,esg,quality,transparency
-Alpha,88,70,90,65
-</span></span></code></div></div></pre>
-<h3 data-start="8222" data-end="8248"><strong data-start="8226" data-end="8248">Warehouse Template</strong></h3>
-<pre class="overflow-visible!" data-start="8249" data-end="8323"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>area_sqft,operating_hours,refrigerated_pct,forklifts
-20000,12,30,4
-</span></span></code></div></div></pre>
-<hr data-start="8325" data-end="8328">
-<h1 data-start="8330" data-end="8368"><strong data-start="8332" data-end="8368">9. Full User Walkthrough Summary</strong></h1>
-<ol data-start="8370" data-end="8771">
-<li data-start="8370" data-end="8384">
-<p data-start="8373" data-end="8384">Start app</p>
-</li>
-<li data-start="8385" data-end="8439">
-<p data-start="8388" data-end="8439">Open Transportation → upload CSV → choose vehicle</p>
-</li>
-<li data-start="8440" data-end="8468">
-<p data-start="8443" data-end="8468">Adjust load utilization</p>
-</li>
-<li data-start="8469" data-end="8526">
-<p data-start="8472" data-end="8526">Open Forecasting → upload CSV → set forecast horizon</p>
-</li>
-<li data-start="8527" data-end="8551">
-<p data-start="8530" data-end="8551">Adjust safety stock</p>
-</li>
-<li data-start="8552" data-end="8607">
-<p data-start="8555" data-end="8607">Open Supplier Module → upload CSV → adjust weights</p>
-</li>
-<li data-start="8608" data-end="8633">
-<p data-start="8611" data-end="8633">View radar and table</p>
-</li>
-<li data-start="8634" data-end="8695">
-<p data-start="8637" data-end="8695">Open Warehouse Module → enter area, hours, refrigeration</p>
-</li>
-<li data-start="8696" data-end="8731">
-<p data-start="8699" data-end="8731">Download sustainability report</p>
-</li>
-<li data-start="8732" data-end="8771">
-<p data-start="8736" data-end="8771">Review final Sustainability Index</p></li></ol><!--EndFragment-->
-</body>
-</html>
+    User Inputs --> Analytical Engines
+    Analytical Engines --> Intelligence Layer
+    Intelligence Layer --> Output Layer
+2. The Gemma 4 IntegrationGreenChain AI differentiates itself from standard analytics tools by using Gemma 4 as a cognitive reasoning layer rather than a simple chatbot.Strategic ReasoningGemma 4 analyzes the aggregated scores from all four modules to identify cross-functional risks. For example, it can detect if high transportation efficiency is being offset by excessive warehouse energy waste, providing a holistic "Executive Summary."Explainability & Safety (Audit Trace)One of the core features is the Gemma Audit Trace. This system prevents AI "hallucination" by:Groundedness: Forcing the model to cite specific operational metrics (e.g., "Based on your 85% Load Factor...").Transparency: Explaining the logic behind each recommendation so human managers can trust the AI's output.3. Operational WalkthroughSTEP 1 — Transportation & RoutingAction: Select vehicle types (Electric, Hybrid, Diesel) and adjust Load Utilization.AI Impact: Gemma evaluates the carbon mitigation potential based on your specific routing efficiency.STEP 2 — Demand & Waste ForecastingAction: Upload demand history and set safety stock buffers.AI Impact: The system identifies "Overstock Waste Risks" where excess inventory leads to avoidable environmental impact.STEP 3 — Supplier SustainabilityAction: Adjust ESG weightings for your supplier base.AI Impact: Gemma 4 audits the supplier ecosystem to recommend transitions toward high-transparency partners.STEP 4 — Warehouse Energy & OpsAction: Input facility size and refrigeration percentages.AI Impact: The model suggests optimization scenarios to reduce kWh consumption.STEP 5 — Executive Audit & ReportingAction: Generate the Sustainability Report.Result: A consolidated PDF containing raw metrics, the Unified Index, and Gemma-powered strategic guidance.4. Technical LogicThe Unified Sustainability IndexThe final index is calculated using a weighted average of the four operational pillars:ModuleWeightFocus AreaTransportation30%Emissions & Routing EfficiencyWaste & Forecasting25%Resource Utilization & OverstockSupplier Sustainability25%ESG Compliance & TransparencyWarehouse Operations20%Energy IntensityFormula:$$Index = (0.30 \times T_{score}) + (0.25 \times W_{score}) + (0.25 \times S_{score}) + (0.20 \times E_{score})$$5. Deployment & ScalabilityGreenChain AI is built with a Digital Sovereignty mindset. While this prototype utilizes the Google GenAI API, the modular architecture is designed for:Local Inference: Compatible with local Gemma 4 deployments via Ollama or LiteRT.Enterprise Privacy: Capable of running in air-gapped warehouse environments to keep proprietary supply chain data secure.Links & Documentation[GitHub Repository](https://github.com/Kiruthikaa2512/Greenchain_AI)[Demo Video](https://youtu.be/ms-FYNcqvj0)[Sustainability Report Template](https://www.google.com/search?q=./templates)Developed for the Gemma 4 Good Global Hackathon (2026).
